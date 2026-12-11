@@ -1,6 +1,6 @@
 cask "chargekeeper" do
-  version "1.0.18"
-  sha256 "1e97996c73c3bf2cf791e202e142100c784a62e98d1dc6ac97258bb0ed384883"
+  version "1.0.19"
+  sha256 "f1e4699faa6a1b126fd916003a2ad874881374965580b2427dadb931fc2ae71b"
 
   url "https://github.com/Vlor999/chargekeeper/releases/download/v#{version}/ChargeKeeper-#{version}.dmg"
   name "ChargeKeeper"
